@@ -1,5 +1,11 @@
 # TBHRP -  Hierarchical Risk Parity with Text-Based Clustering
 
+[https://zenodo.org/badge/DOI/10.5281/zenodo.24670063.svg]](https://doi.org/10.5281/zenodo.24670063)
+[[https://img.shields.io/badge/FMPM%202026-10.1007%2Fs11408--025--00491--8-0F766E]](https://doi.org/10.1007/s11408-025-00491-8)
+[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
+
+Official Python implementation of **Rayfield, B. (2026). "Text based hierarchical risk parity (TBHRP)." *Financial Markets and Portfolio Management*, 40(3), 375–392.** If you use this code or data pipeline, please cite the [published paper](https://doi.org/10.1007/s11408-025-00491-8) and the [archived software release](https://doi.org/10.5281/zenodo.24670063).
+
 TBHRP (Text-Based Hierarchical Risk Parity) is a portfolio optimization method that extends the traditional Hierarchical Risk Parity (HRP) algorithm. It enhances HRP's clustering step by grouping assets based on the textual similarity of their financial filings (specifically, Item 1 Business Descriptions from 10-K reports, but nearly all text could be used) using TF-IDF.
 
 HRP is a robust alternative to mean-variance optimization because it does not require the explicit inversion of the covariance matrix, making it less sensitive to estimation errors. TBHRP aims to further improve diversification by clustering companies based on fundamental business similarity rather than just price correlation.
