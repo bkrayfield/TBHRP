@@ -1,10 +1,35 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite the published article below."
+title: "Text Based Hierarchical Risk Parity (TBHRP)"
+version: "1.0.0"
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/bkrayfield/TBHRP"
+url: "https://blakerayfield.com/topics/portfolio-optimization/"
+keywords:
+  - "hierarchical risk parity"
+  - "portfolio optimization"
+  - "natural language processing"
+  - "fintech"
+  - "quantitative finance"
+  - "python"
 authors:
   - family-names: "Rayfield"
     given-names: "Blake"
     orcid: "https://orcid.org/0000-0003-0390-1587"
-title: "Text Based Hierarchical Risk Parity (TBHRP)"
-version: "1.0"
-date-released: 2025-10-08
-repository-code: "https://github.com/bkrayfield/TBHRP"
+    affiliation: "University of North Florida"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Rayfield"
+      given-names: "Blake"
+      orcid: "https://orcid.org/0000-0003-0390-1587"
+      affiliation: "University of North Florida"
+  title: "Text based hierarchical risk parity (TBHRP)"
+  journal: "Financial Markets and Portfolio Management"
+  volume: 40
+  issue: 3
+  start: 375
+  end: 392
+  year: 2026
+  doi: "10.1007/s11408-025-00491-8"
