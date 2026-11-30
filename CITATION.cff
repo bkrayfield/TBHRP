@@ -4,6 +4,7 @@ title: "Text Based Hierarchical Risk Parity (TBHRP)"
 version: "1.0.0"
 date-released: 2026-11-29
 license: MIT
+doi: "10.5281/zenodo.24670063"
 repository-code: "https://github.com/bkrayfield/TBHRP"
 url: "https://blakerayfield.com/topics/portfolio-optimization/"
 keywords:
